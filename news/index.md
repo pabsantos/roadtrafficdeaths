@@ -1,8 +1,14 @@
 # Changelog
 
+## roadtrafficdeaths 0.8.0
+
+- Add 2025 data
+  ([\#20](https://github.com/pabsantos/roadtrafficdeaths/issues/20))
+
 ## roadtrafficdeaths 0.7.0
 
 - Add 2024 data
+  ([\#18](https://github.com/pabsantos/roadtrafficdeaths/issues/18))
 
 ## roadtrafficdeaths 0.6.0
 

@@ -12,16 +12,16 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/pabsantos/roadtrafficdeaths/blob/v0.7.0/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/pabsantos/roadtrafficdeaths/blob/main/DESCRIPTION)
 
-Santos PAB, Saraiva JPM (2025). *roadtrafficdeaths: Road Traffic Deaths
-Data from Brazil*. R package version 0.7.0,
+Santos PAB, Saraiva JPM (2026). *roadtrafficdeaths: Road Traffic Deaths
+Data from Brazil*. R package version 0.8.0,
 <https://pabsantos.github.io/roadtrafficdeaths/>.
 
     @Manual{,
       title = {roadtrafficdeaths: Road Traffic Deaths Data from Brazil},
       author = {Pedro Augusto Borges Santos and João Pedro Melani Saraiva},
-      year = {2025},
-      note = {R package version 0.7.0},
+      year = {2026},
+      note = {R package version 0.8.0},
       url = {https://pabsantos.github.io/roadtrafficdeaths/},
     }
