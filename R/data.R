@@ -1,11 +1,11 @@
 #' Brazilian road traffic deaths data
 #'
 #' Death certificates from road traffic crashes. Data from the Brazilian
-#' Ministry of Health, between 1996 and 2024. All variables are encoded in
+#' Ministry of Health, between 1996 and 2025. All variables are encoded in
 #' Brazilian Portuguese.
 #'
 #' @format ## `rtdeaths` dataset
-#' A `data.frame` with 1,005,743 rows and 23 columns:
+#' A `data.frame` with 1,080,498 rows and 23 columns:
 #' \describe{
 #'   \item{\code{cid}}{ICD-10 code of main cause of death}
 #'   \item{\code{cod_modal_vitima}}{Code that identifies type of transport}

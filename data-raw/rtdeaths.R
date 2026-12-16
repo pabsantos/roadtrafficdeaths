@@ -7,7 +7,7 @@ library(readODS)
 
 datasus_doext <- fetch_datasus(
   year_start = 1996,
-  year_end = 2024,
+  year_end = 2025,
   information_system = "SIM-DOEXT",
   vars = c(
     "CAUSABAS", "CODMUNOCOR", "DTOBITO", "IDADE", "SEXO", "RACACOR", "ESC",
